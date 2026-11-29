@@ -23,7 +23,6 @@
 </td>
 <td valign="top" width="280">
 
-<img src="https://www.kavish.tech/profile.png" width="260" alt="Kavish Shah" />
 
 </td>
 </tr>
