@@ -1,18 +1,16 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&pause=1500&color=0D3A35&background=FBF6F0&center=true&vCenter=true&width=700&height=70&lines=Hello,+I+am+@Kavish2509" alt="Hello, I am @Kavish2509" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=40&duration=1&pause=100000&color=0D3A35&background=FBF6F0&center=true&vCenter=true&width=700&height=100&lines=Hello,+I+am+Kavish" alt="Hello, I am Kavish" />
 
-</div>
-
-<table>
-<tr>
-<td valign="top">
-
-<h3>AI developer, Full Stack Engineer, Infra guy, 1x Founder, 4x Hackathon Winner, 6x Intern who <i>LOVES</i> shipping fast :-)</h3>
-
-<a href="https://www.kavish.tech/extras/what-people-say"><b>see what people have said about me ↗</b></a>
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=20&pause=1500&color=276152&background=FBF6F0&center=true&vCenter=true&width=700&height=50&lines=AI+Developer;Full+Stack+Engineer;Infra+Guy;1x+Founder;4x+Hackathon+Winner;6x+Intern+who+LOVES+shipping+fast" alt="Roles" />
 
 <br/><br/>
+
+<a href="https://kavish.tech">
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=FBF6F0&height=120&section=header&text=My%20Portfolio&fontSize=32&fontColor=0D3A35&fontAlign=50&fontAlignY=42&desc=kavish.tech&descAlign=50&descAlignY=72&descSize=18" width="700" alt="Visit my portfolio at kavish.tech" />
+</a>
+
+<br/>
 
 <a href="https://github.com/dranzer-17"><img src="https://img.shields.io/badge/-GitHub-0D3A35?style=for-the-badge&logo=github&logoColor=FBF6F0" /></a>
 <a href="https://www.linkedin.com/in/kavish-shah-937590281/"><img src="https://img.shields.io/badge/-LinkedIn-0D3A35?style=for-the-badge&logo=linkedin&logoColor=FBF6F0" /></a>
@@ -20,41 +18,28 @@
 <a href="https://cal.com/kavish-shah-5hazgb/quick-chat"><img src="https://img.shields.io/badge/-Book%20a%20call-276152?style=for-the-badge&logo=googlecalendar&logoColor=FBF6F0" /></a>
 <a href="https://x.com/kavish2509"><img src="https://img.shields.io/badge/-X-0D3A35?style=for-the-badge&logo=x&logoColor=FBF6F0" /></a>
 
-</td>
-<td valign="top" width="280">
-
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-### About Me
+### 👨‍💻 What I Do
 
-I am a **STRONG** believer of the mindset **"Jack of all trades and a master of none but still better than a master of one"** 😊. I have worked at 6 companies (startups mostly ;)) and built AI automations for a LOT of international clients.
+I build AI agents, full stack products and the infra that keeps them running. Fourth-year B.Tech student in AI and Data Science from Mumbai, with 6 startup internships behind me (including Tsenta, YC S26, and Bytebell.ai) and AI automations shipped for international clients.
 
-You'll find me most active on [X](https://x.com/kavish2509).
+### 🚀 Currently
 
-Currently I am in my **4th** year of B.Tech pursuing from Mumbai, **India**.
+- **Founder of [Kailos](https://kailos.app)**: an AI networking agent that matches founders, developers and investors on live intent
+- **Researcher**: published on arXiv in vision-language models
+- **Consulting** through Kavish Consultancy
 
-**What I love is meeting new people and [networking](https://kavish.tech).**
-I was at 6 clubs in my college just to network with different students 😅
+### 🛠️ Things I've Built
 
----
+- **Aletheia**: a multi-agent pipeline with 20+ agents
+- **Arbiter**: OSINT election intelligence and social media monitoring
+- **Kuber**: AI-powered cold outreach automation
+- **Complaint AI**: banking complaint management with multi-agent orchestration
 
-### What I'm Building
-
-- 🌱 **Founder of [Kailos](https://kailos.app)**: an AI networking agent that matches founders, developers and investors on live intent
-- 🧠 **Researcher**: published on arXiv in vision-language models
-- 💼 **6 AI startup internships**, including Tsenta (YC S26) and Bytebell.ai
-- 🤖 **Aletheia**: a multi-agent pipeline with 20+ agents
-- 🗳️ **Arbiter**: an OSINT election intelligence and social media monitoring platform
-- 📨 **Kuber**: an AI-powered cold outreach automation platform
-
----
-
-### Stack
+### 🧰 Stack
 
 ![Python](https://img.shields.io/badge/-Python-0D3A35?style=flat-square&logo=python&logoColor=FBF6F0)
 ![TypeScript](https://img.shields.io/badge/-TypeScript-0D3A35?style=flat-square&logo=typescript&logoColor=FBF6F0)
@@ -64,9 +49,7 @@ I was at 6 clubs in my college just to network with different students 😅
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-0D3A35?style=flat-square&logo=postgresql&logoColor=FBF6F0)
 ![Docker](https://img.shields.io/badge/-Docker-0D3A35?style=flat-square&logo=docker&logoColor=FBF6F0)
 
----
-
-### GitHub Stats
+### 📊 GitHub Stats
 
 <div align="center">
 
@@ -75,8 +58,6 @@ I was at 6 clubs in my college just to network with different students 😅
 
 </div>
 
----
+### 🤝 Let's Connect
 
-### Let's Connect
-
-Send me Hi 👋 at [kavish17shah2509@gmail.com](mailto:kavish17shah2509@gmail.com) or [X](https://x.com/kavish2509) to chat about project ideas, brainstorm or just network. We can also schedule a meet on my [cal.com](https://cal.com/kavish-shah-5hazgb/quick-chat).
+I love meeting new people. Say hi at [kavish17shah2509@gmail.com](mailto:kavish17shah2509@gmail.com) or [X](https://x.com/kavish2509), or [book a quick chat](https://cal.com/kavish-shah-5hazgb/quick-chat).
