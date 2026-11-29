@@ -10,7 +10,7 @@
 
 <h3>AI developer, Full Stack Engineer, Infra guy, 1x Founder, 4x Hackathon Winner, 6x Intern who <i>LOVES</i> shipping fast :-)</h3>
 
-<a href="https://kavish.tech"><b>see what people have said about me ↗</b></a>
+<a href="https://www.kavish.tech/extras/what-people-say"><b>see what people have said about me ↗</b></a>
 
 <br/><br/>
 
