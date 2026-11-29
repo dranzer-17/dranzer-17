@@ -2,18 +2,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=40&duration=1&pause=100000&color=0D3A35&background=FBF6F0&center=true&vCenter=true&width=700&height=100&lines=Hello,+I+am+Kavish" alt="Hello, I am Kavish" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=500&size=20&pause=1500&color=276152&background=FBF6F0&center=true&vCenter=true&width=700&height=50&lines=AI+Developer;Full+Stack+Engineer;Infra+Guy;4x+Hackathon+Winner;6x+Intern+who+LOVES+shipping+fast" alt="Roles" />
-
-<br/><br/>
-
-<a href="https://kavish.tech"><img src="https://img.shields.io/badge/-PORTFOLIO%20%20kavish.tech-276152?style=for-the-badge&logo=googlechrome&logoColor=FBF6F0" /></a>
-
 <br/>
 
-<a href="https://www.linkedin.com/in/kavish-shah-937590281/"><img src="https://img.shields.io/badge/-LinkedIn-0D3A35?style=for-the-badge&logo=linkedin&logoColor=FBF6F0" /></a>
+<a href="https://kavish.tech"><img src="https://img.shields.io/badge/-PORTFOLIO-276152?style=for-the-badge&logo=googlechrome&logoColor=FBF6F0" /></a>
+<a href="https://www.linkedin.com/in/kavish-shah-937590281/"><img src="https://img.shields.io/badge/-LINKEDIN-0D3A35?style=for-the-badge&logo=linkedin&logoColor=FBF6F0" /></a>
 <a href="https://x.com/kavish2509"><img src="https://img.shields.io/badge/-X-0D3A35?style=for-the-badge&logo=x&logoColor=FBF6F0" /></a>
-<a href="mailto:kavish17shah2509@gmail.com"><img src="https://img.shields.io/badge/-Email-0D3A35?style=for-the-badge&logo=gmail&logoColor=FBF6F0" /></a>
-<a href="https://cal.com/kavish-shah-5hazgb/quick-chat"><img src="https://img.shields.io/badge/-Book%20a%20call-0D3A35?style=for-the-badge&logo=googlecalendar&logoColor=FBF6F0" /></a>
+<a href="mailto:kavish17shah2509@gmail.com"><img src="https://img.shields.io/badge/-EMAIL-0D3A35?style=for-the-badge&logo=gmail&logoColor=FBF6F0" /></a>
+<a href="https://cal.com/kavish-shah-5hazgb/quick-chat"><img src="https://img.shields.io/badge/-CAL.COM-0D3A35?style=for-the-badge&logo=googlecalendar&logoColor=FBF6F0" /></a>
 
 </div>
 
